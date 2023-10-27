@@ -54,10 +54,9 @@ Der Touchscreen soll eine Landscape Darstellung ermöglichen.
 
 
 ## Use Cases Diagrams
-
-TODO Add Image
-
-
+![image1](https://github.com/MaxTrautwein/HS-Esslingen-G3-WS2324-FIS/assets/46843360/924a8c8b-7989-400e-9dc6-4a0bcc75f31e)
+![image2](https://github.com/MaxTrautwein/HS-Esslingen-G3-WS2324-FIS/assets/46843360/6884be22-b9c9-4040-80c9-d29ce1b1c17b)
+![image3](https://github.com/MaxTrautwein/HS-Esslingen-G3-WS2324-FIS/assets/46843360/f2482994-ba47-41a0-aed7-9500d439159e)
 
 # Functional Requirements
 ## 7. Scope of the work
