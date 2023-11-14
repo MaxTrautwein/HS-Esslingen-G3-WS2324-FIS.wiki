@@ -7,9 +7,9 @@ In this manual test we want to test our software in the case of a user searching
 ## Test
 
 ### Step 1:
-Enter the wanted room-number into the searchbar and klick on the search button. If the room exitst, its details should be shown now.
+Enter the wanted room-number into the searchbar and klick on the search button.
 ### Expected Result:
-The details of the room is shown or a message is displayed that the room doesn´t exist or that the room could not be found
+The details of the room is shown if the room exists. If not, a message is displayed that the room doesn´t exist or that the room could not be found
 ### Step 2:
 Click on the "go" button to get the route to the room.
 ### Expected Result:
