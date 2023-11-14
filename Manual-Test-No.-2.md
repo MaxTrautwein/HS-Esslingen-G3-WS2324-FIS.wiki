@@ -17,7 +17,7 @@ The route to the room is displayed.
 ### Step 3:
 Click on the hs-esslingen logo to return to the default view.
 ### Expected Result:
-The default view is reached.
+The default state is reached.
 
 ## Result
 
