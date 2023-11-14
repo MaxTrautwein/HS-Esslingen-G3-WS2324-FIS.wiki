@@ -1,7 +1,7 @@
 # Manual Test No. 2, Room finding
 
 ## Description
-In this test we want to test our software in the case of a user searching for a specific room and geting the information about the route to that particular room.
+In this manual test we want to test our software in the case of a user searching for a specific room and geting the information about the route to that particular room.
 
 
 ## Test
