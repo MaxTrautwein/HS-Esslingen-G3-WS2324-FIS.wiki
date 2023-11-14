@@ -2,7 +2,7 @@
 
 ## Description
 
-In this Manual test, we want to test our software to show detailed information about appointments shown in the default state when provoked.
+In this manual test, we want to test our software to show detailed information about appointments shown in the default state, when provoked.
 
 ## Test
 
