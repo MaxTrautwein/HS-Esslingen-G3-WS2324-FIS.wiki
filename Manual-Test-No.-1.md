@@ -15,4 +15,3 @@ Klick beside the highlighted area or the close button to return to the default s
 
 ## Result
 
-## Learnings
