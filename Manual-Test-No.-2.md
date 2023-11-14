@@ -15,4 +15,3 @@ Click on the hs-esslingen logo to return to the default view.
 
 ## Result
 
-## Learnings
