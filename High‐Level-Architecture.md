@@ -10,4 +10,4 @@
 The Frontend communicates with the Backend via API calls.
 
 In the Backend, the main.py API defines Endpoints, dw.py accesses the Database.
-In the appointments.py, appointments, as objects interact with each other in the Backend
+In the appointments.py, appointments, as objects interact with each other in the Backend.
