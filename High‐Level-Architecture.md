@@ -1,6 +1,6 @@
 # What are the components?
 
-### Components we used are:
+### Components we used
 * Frontend, with the use of HTML, CSS and JS. We also made use of jQuery and Bootstrap.
 * Backend, with Phyton and Flask
 * Database, with PostgreSQL
